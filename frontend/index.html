@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GamerHub - Catálogo</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="barra">
+    <a class="logo" href="index.html">GamerHub</a>
+    <nav id="navbar"></nav>
+  </header>
+
+  <main class="contenedor">
+    <h1>Catálogo de productos</h1>
+    <section class="filtros-catalogo" aria-label="Buscar y filtrar productos">
+      <label for="buscarProducto">Buscar producto</label>
+      <input type="search" id="buscarProducto" placeholder="Escribe el nombre de un producto">
+      <label for="filtroCategoria">Categoría</label>
+      <select id="filtroCategoria">
+        <option value="">Todas las categorías</option>
+      </select>
+      <label for="filtroSubcategoria">Subcategoría</label>
+      <select id="filtroSubcategoria" disabled>
+        <option value="">Todas las subcategorías</option>
+      </select>
+    </section>
+    <p id="estadoCatalogo" class="estado-catalogo" aria-live="polite"></p>
+    <section id="catalogoProductos" class="rejilla-productos" aria-label="Productos"></section>
+  </main>
+
+  <script src="js/sesion.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>
